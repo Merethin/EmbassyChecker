@@ -101,7 +101,7 @@ def main():
             if thirdCheckPassed:
                 print(f'{Fore.GREEN}\u2713 No embassies with blacklisted regions found!{Style.RESET_ALL}')
 
-            # third check: does the region have any embassies with blacklisted regions
+            # fourth check: does the region have any second-degree embassies with blacklisted regions
             fourthCheckPassed = True
             print(f'{Fore.WHITE}\u2e30 Checking for second-degree embassies with blacklisted regions{Style.RESET_ALL}')
 
